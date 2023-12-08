@@ -80,6 +80,10 @@ checkNumber()
 <summary style="font-size:20px;font-weight:bold;">Git GuideLine</summary>
 
 - develop 브랜치로만 PR 한다.
+
+만약 1명이 main 으로 pr 을 보내고 병합까지 해버린다면,😱
+🧊🌊 반팔👕 반바지🩳 입고 아이스🧊 버킷🧺 챌린지 인증하기 🧊🥶
+
 - 제목의 대괄호 안은 add, modify, delete, refactor 로 크게 구분한다.
 - 제목에는 컴포넌트명과, PR 되는 내용을 요약하여 작성한다.
 - 제목은 명사형으로 작성한다. (예: 토글 기능 추가, 로고 이미지 삭제)
@@ -99,3 +103,10 @@ checkNumber()
 - 내용에 구현 내용, 스크린샷을 첨부하고 issue 를 닫는다.
 
 </details>
+
+<summary style="font-size:20px;font-weight:bold;">참고사항</summary>
+
+올릴 때 : git push origin 브랜치명
+받을 때 : git pull upstream 브랜치명
+
+
