@@ -98,7 +98,7 @@ checkNumber()
 ### 2. Git Project Guideline
 
 - 개발 관련 Task 작성 시, 제목은 [이름] 브랜치명 or 컴포넌트명 or 파일명 을 포함하여 형식에 맞춰 작성한다.
-- 예: [다연] input-box 컴포넌트 구현
+- 예: [희소] input-box 컴포넌트 구현
 - Task 시작일에 맞는 milestone 을 선택한다.
 - 내용에 구현 내용, 스크린샷을 첨부하고 issue 를 닫는다.
 
@@ -106,7 +106,7 @@ checkNumber()
 
 <summary style="font-size:20px;font-weight:bold;">참고사항</summary>
 
-올릴 때 : git push origin 브랜치명
+올릴 때 : git push origin 브랜치명<br/>
 받을 때 : git pull upstream 브랜치명
 
 
