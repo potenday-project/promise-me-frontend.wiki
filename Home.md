@@ -81,7 +81,7 @@ checkNumber()
 
 - develop 브랜치로만 PR 한다.
 
-만약 1명이 main 으로 pr 을 보내고 병합까지 해버린다면,😱
+만약 1명이 main 으로 pr 을 보내고 병합까지 해버린다면,😱<br/>
 🧊🌊 반팔👕 반바지🩳 입고 아이스🧊 버킷🧺 챌린지 인증하기 🧊🥶
 
 - 제목의 대괄호 안은 add, modify, delete, refactor 로 크게 구분한다.
