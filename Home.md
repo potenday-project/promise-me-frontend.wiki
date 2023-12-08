@@ -74,6 +74,10 @@ checkNumber()
   - 핵심 내용을 요약하여 1~2 줄로 작성
   - 남겨야 할 메시지가 많을 경우 git issue 사용
 
+예시
+![image](https://github.com/potenday-project/promise-me-frontend/assets/134567479/81b2cff7-6fb4-4800-905e-58b9be6f540a)
+
+
 </details>
 
 <details>
@@ -94,6 +98,10 @@ checkNumber()
 |[add] InputBox 마크업 추가|
 |:---|
 |input box 컴포넌트에 해당하는 마크업 추가하였습니다. <br> - 미구현 사항: 스타일링, props 전달|
+
+예시
+![image](https://github.com/potenday-project/promise-me-frontend/assets/134567479/44280dc9-4fc8-4a71-b2ae-955b9a84ac89)
+
 
 ### 2. Git Project Guideline
 
