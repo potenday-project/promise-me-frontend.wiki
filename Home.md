@@ -71,6 +71,7 @@ checkNumber()
 |🚀 deploy|프로젝트 배포|
 
 <summary>settings.json 에 넣기</summary>
+
 <details>
 ```
     "gitmoji.onlyUseAdditionalEmojis": true,
