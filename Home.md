@@ -70,6 +70,85 @@ checkNumber()
 |🎉 init|초기 커밋|
 |🚀 deploy|프로젝트 배포|
 
+<summary>settings.json 에 넣기</summary>
+<details>
+```
+    "gitmoji.onlyUseAdditionalEmojis": true,
+    "gitmoji.additionalEmojis": [
+        {
+            "emoji": "✨",
+            "code": ":sparkles:",
+            "description": "기능 및 코드 추가"
+        },
+        {
+            "emoji": "🔥",
+            "code": ":fire:",
+            "description": "기능 및 코드 제거"
+        },
+        {
+            "emoji": "🌊",
+            "code": ":ocean:",
+            "description": "기능 및 코드 수정"
+        },
+        {
+            "emoji": "🎨",
+            "code": ":art:",
+            "description": "코드 스타일링"
+        },
+        {
+            "emoji": "➕",
+            "code": ":heavy_plus_sign:",
+            "description": "파일 추가"
+        },
+        {
+            "emoji": "➖",
+            "code": ":heavy_minus_sign:",
+            "description": "파일 제거"
+        },
+        {
+            "emoji": "📦",
+            "code": ":package:",
+            "description": "파일 이동"
+        },
+        {
+            "emoji": "🏗️",
+            "code": ":building_construction:",
+            "description": "프로젝트 구조 변경"
+        },
+        {
+            "emoji": "🐛",
+            "code": ":bug:",
+            "description": "버그 수정"
+        },
+        {
+            "emoji": "🚑",
+            "code": ":ambulance:",
+            "description": "치명적인 버그 수정"
+        },
+        {
+            "emoji": "♻️",
+            "code": ":recycle:",
+            "description": "코드 리팩토링"
+        },
+        {
+            "emoji": "📝",
+            "code": ":memo:",
+            "description": "문서 작성 및 편집"
+        },
+        {
+            "emoji": "🎉",
+            "code": ":tada:",
+            "description": "초기 커밋"
+        },
+        {
+            "emoji": "🚀",
+            "code": ":rocket:",
+            "description": "프로젝트 배포"
+        }
+    ],
+```
+</details>
+
 - 커밋 메시지를 너무 길게 작성하지 말 것
   - 핵심 내용을 요약하여 1~2 줄로 작성
   - 남겨야 할 메시지가 많을 경우 git issue 사용
